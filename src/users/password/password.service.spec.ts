@@ -1,7 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { PasswordService } from './password.service';
 import * as bcrypt from 'bcrypt';
-import { beforeEach, describe, it } from 'node:test';
 
 jest.mock('bcrypt', () => ({
   hash: jest.fn(),
@@ -20,7 +19,7 @@ describe('PasswordService', () => {
   });
 
   it('should be defined', () => {
-    expec(service).toBeDefined();
+    expect(service).toBeDefined();
   });
 
   it('should hash password', async () => {
